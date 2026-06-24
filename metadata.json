@@ -1,0 +1,6 @@
+{
+  "name": "GBIF Gap Explorer",
+  "description": "Decision support tool for biodiversity data coverage analysis and gap visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
